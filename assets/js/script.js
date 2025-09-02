@@ -276,6 +276,9 @@
                 })
     
               }
+
+              // Zoom ảnh
+              new Viewer(newChat);
             }else{
               console.log("No date available");
             }
