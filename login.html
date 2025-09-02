@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang đăng nhập</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="alert-list"></div>
+    <div class="chat-app" chat>
+        <header class="header">
+            <div class="inner-logo">
+                <a href="index.html">Chat App</a>
+            </div>
+            <div class="inner-actions">
+                <a href="login.html" button-login>Đăng nhập</a>
+                <a href="register.html" button-register> Đăng ký</a>
+                <a href="javascript:;" button-logout>Đăng xuất</a>
+            </div>
+        </header>
+        <h3>Đăng nhập tài khoản</h3>
+        
+        <form id="form-login" class="form">
+            <div class="form__group">
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email" required>
+            </div>
+            <div class="form__group">
+                <label for="password">Mật khẩu</label>
+                <input type="password" name="password" id="password" required>
+            </div>
+            <button class="form__button">Đăng nhập</button>
+        </form>
+    </div>
+    <script src="assets/js/script.js" type="module"></script>
+</body>
+</html>
